@@ -1,0 +1,2265 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:09904ae5-7fe8-49cf-af47-7586e7e43a77",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-20T15:09:22Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "ParseYourRFP component SBOM generator",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:generic/ParseYourRFP@1.0.0",
+      "name": "ParseYourRFP",
+      "version": "1.0.0",
+      "supplier": {
+        "name": "ParseYourRFP, LLC"
+      },
+      "description": "Customer distribution of third-party components only. Proprietary application internals are omitted."
+    },
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyside6-essentials@6.12.0",
+      "name": "PySide6-Essentials",
+      "version": "6.12.0",
+      "supplier": {
+        "name": "The Qt Company"
+      },
+      "licenses": [
+        {
+          "expression": "LGPL-3.0-only"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/pyside6-essentials@6.12.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d5b87ccb0a7c305854bd120242b0a75002d0b50a35532d0f6171e4ed0f3cc82a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f57ed38afd95d0306cca9d88d997f639f70c7628a4f1f064eae291d579487121"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "099c1a597cf33c1b000e11cf68a0b82d216fb802bf81726efc720394f10c7751"
+        }
+      ],
+      "properties": [
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "LGPL-3.0-only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/shiboken6@6.12.0",
+      "name": "shiboken6",
+      "version": "6.12.0",
+      "supplier": {
+        "name": "The Qt Company"
+      },
+      "licenses": [
+        {
+          "expression": "LGPL-3.0-only"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/shiboken6@6.12.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "07c318c02be5a3a9f1475f5a2d0cd438f4d4ea3288c28e2e10bc5ebbbec8de86"
+        }
+      ],
+      "properties": [
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "LGPL-3.0-only"
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "bom-ref": "pkg:generic/qt@6.12.0",
+      "name": "Qt",
+      "version": "6.12.0",
+      "supplier": {
+        "name": "The Qt Company"
+      },
+      "licenses": [
+        {
+          "expression": "LGPL-3.0-only"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/qt@6.12.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307"
+        }
+      ],
+      "description": "Qt Core, Gui, Widgets, Network, Svg, and OpenGL 6.12.0",
+      "properties": [
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "LGPL-3.0-only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cryptography@50.0.2",
+      "name": "cryptography",
+      "version": "50.0.2",
+      "supplier": {
+        "name": "The Python Cryptographic Authority"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/cryptography@50.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1d4332a447cab13dec8e3a533ad579e0e562b79e40822c931f33769758fc7156"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cffi@2.1.1",
+      "name": "cffi",
+      "version": "2.1.1",
+      "supplier": {
+        "name": "Armin Rigo and Maciej Fijalkowski"
+      },
+      "licenses": [
+        {
+          "expression": "MIT-0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/cffi@2.1.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycparser@3.12",
+      "name": "pycparser",
+      "version": "3.12",
+      "supplier": {
+        "name": "Eli Bendersky"
+      },
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/pycparser@3.12"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openpyxl@3.1.5",
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "supplier": {
+        "name": "openpyxl developers"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/openpyxl@3.1.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/et-xmlfile@2.0.0",
+      "name": "et_xmlfile",
+      "version": "2.0.0",
+      "supplier": {
+        "name": "et_xmlfile developers"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/et-xmlfile@2.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-docx@1.2.0",
+      "name": "python-docx",
+      "version": "1.2.0",
+      "supplier": {
+        "name": "Steve Canny"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/python-docx@1.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/lxml@6.1.3",
+      "name": "lxml",
+      "version": "6.1.3",
+      "supplier": {
+        "name": "lxml developers"
+      },
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/lxml@6.1.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b42ee5cb764ab38afb290d5aa62fa4c81ee0bdbe09b1bf06d906b02d9a56e170"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "45222d94ddd511536f3b2f7d9deae3b2339b4ce0f075f1ca25703b07cad9dd21"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pdfplumber@0.11.10",
+      "name": "pdfplumber",
+      "version": "0.11.10",
+      "supplier": {
+        "name": "Jeremy Singer-Vine"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/pdfplumber@0.11.10"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pdfminer.six@20260107",
+      "name": "pdfminer.six",
+      "version": "20260107",
+      "supplier": {
+        "name": "Yusuke Shinyama and Pieter Marsman"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/pdfminer.six@20260107"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pypdfium2@5.15.2",
+      "name": "pypdfium2",
+      "version": "5.15.2",
+      "supplier": {
+        "name": "pypdfium2 developers"
+      },
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause OR Apache-2.0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/pypdfium2@5.15.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "42d87f68957d745ce9377dfb1d8d63691e19082a7ec29ff421d22779d3142b29"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/pdfium@159.0.8149.0",
+      "name": "PDFium",
+      "version": "159.0.8149.0",
+      "supplier": {
+        "name": "The PDFium Authors"
+      },
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/pdfium@159.0.8149.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "42d87f68957d745ce9377dfb1d8d63691e19082a7ec29ff421d22779d3142b29"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow@13.0.0",
+      "name": "Pillow",
+      "version": "13.0.0",
+      "supplier": {
+        "name": "Jeffrey A. Clark and contributors"
+      },
+      "licenses": [
+        {
+          "expression": "MIT-CMU"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/pillow@13.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7140f56d38dd6cd51512f8122386bcb914c5df2a82eb5f719c973527d9213cee"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/charset-normalizer@3.5.2",
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "supplier": {
+        "name": "Ahmed R. TAHRI"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/charset-normalizer@3.5.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "supplier": {
+        "name": "Python typing developers"
+      },
+      "licenses": [
+        {
+          "expression": "PSF-2.0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:pypi/typing-extensions@4.16.0"
+    },
+    {
+      "type": "platform",
+      "bom-ref": "pkg:generic/cpython@3.12.10",
+      "name": "CPython",
+      "version": "3.12.10",
+      "supplier": {
+        "name": "Python Software Foundation"
+      },
+      "licenses": [
+        {
+          "expression": "PSF-2.0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/cpython@3.12.10",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/openssl@3.0.16",
+      "name": "OpenSSL",
+      "version": "3.0.16",
+      "supplier": {
+        "name": "The OpenSSL Project"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/openssl@3.0.16",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "007142039f04d04e0ed607bda53de095e5bc6a8a10d26ecedde94ea7d2d7eefe"
+        }
+      ],
+      "description": "OpenSSL bundled with CPython"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/openssl@3.6.3",
+      "name": "OpenSSL",
+      "version": "3.6.3",
+      "supplier": {
+        "name": "The OpenSSL Project"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/openssl@3.6.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c511a9db1adb7886f77026d8808a2217ac3f7975fca46b8bdb4dcc9072fd9f87"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b94df46997b95262b9013bf9eb8a37fe53ff8cd877a39894ecca5bc74ce34092"
+        }
+      ],
+      "description": "OpenSSL 3.6.3 distributed as libcrypto-3-x64.dll and libssl-3-x64.dll"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/openssl@4.0.3",
+      "name": "OpenSSL",
+      "version": "4.0.3",
+      "supplier": {
+        "name": "The OpenSSL Project"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/openssl@4.0.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1d4332a447cab13dec8e3a533ad579e0e562b79e40822c931f33769758fc7156"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "325b5c806167c13b40b1ffeadfe0248197c00eccc4cf123ec1e28d2d2fd216d9"
+        }
+      ],
+      "description": "OpenSSL 4.0.3 statically embedded in cryptography 50.0.2 _rust.pyd",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:linkage",
+          "value": "static"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libiconv@1.17.1",
+      "name": "libiconv",
+      "version": "1.17.1",
+      "supplier": {
+        "name": "GNU Project and winlibs"
+      },
+      "licenses": [
+        {
+          "expression": "LGPL-2.1-only"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/libiconv@1.17.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "090225898fc0b37fe1f0d3ecc3938c926de77cd7f8c3636a5c9712b61e7af849"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "89dd45d7f074ddae04dcd25cc4ceace3432c04b72dc36a6508854aac713f3eb6"
+        }
+      ],
+      "description": "GNU libiconv 1.17 packaged for Windows as revision 1.17.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libxml2@2.11.9",
+      "name": "libxml2",
+      "version": "2.11.9",
+      "supplier": {
+        "name": "xmlsoft"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/libxml2@2.11.9",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ff23c75d4b3991042f9bbe7fd38ccc50616349a3c1b583c328d996be22e52b64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libxslt@1.1.45",
+      "name": "libxslt",
+      "version": "1.1.45",
+      "supplier": {
+        "name": "xmlsoft"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/libxslt@1.1.45",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e6fcfa1cf6719630e83c39a5448687db65084b0a375af366c9a857b62c3e4bf7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/zlib@1.3.2",
+      "name": "zlib",
+      "version": "1.3.2",
+      "supplier": {
+        "name": "Jean-loup Gailly and Mark Adler"
+      },
+      "licenses": [
+        {
+          "expression": "Zlib"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:generic/zlib@1.3.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e1c1bcaa1dea202057f96614565c5773ee9c9be7033b470f2b746ab8a9070f01"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/feather-icons",
+      "name": "Feather icons",
+      "version": "4.29.0",
+      "supplier": {
+        "name": "Cole Bemis"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "copyright": "Copyright (c) 2013-2017 Cole Bemis"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/vcredist@14",
+      "name": "Microsoft Visual C++ runtime",
+      "version": "14",
+      "supplier": {
+        "name": "Microsoft Corporation"
+      },
+      "licenses": [
+        {
+          "expression": "LicenseRef-Microsoft-Visual-Cpp-Runtime"
+        }
+      ],
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/cryptography-cffi@0.50.2",
+      "name": "cryptography-cffi",
+      "version": "0.50.2",
+      "supplier": {
+        "name": "The Python Cryptographic Authority"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/cryptography-cffi@0.50.2",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:coverage",
+          "value": "covered by cryptography Apache-2.0 OR BSD-3-Clause notices"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/cryptography-crypto@0.50.2",
+      "name": "cryptography-crypto",
+      "version": "0.50.2",
+      "supplier": {
+        "name": "The Python Cryptographic Authority"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/cryptography-crypto@0.50.2",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:coverage",
+          "value": "covered by cryptography Apache-2.0 OR BSD-3-Clause notices"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/cryptography-keepalive@0.50.2",
+      "name": "cryptography-keepalive",
+      "version": "0.50.2",
+      "supplier": {
+        "name": "The Python Cryptographic Authority"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/cryptography-keepalive@0.50.2",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:coverage",
+          "value": "covered by cryptography Apache-2.0 OR BSD-3-Clause notices"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/cryptography-key-parsing@0.50.2",
+      "name": "cryptography-key-parsing",
+      "version": "0.50.2",
+      "supplier": {
+        "name": "The Python Cryptographic Authority"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/cryptography-key-parsing@0.50.2",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:coverage",
+          "value": "covered by cryptography Apache-2.0 OR BSD-3-Clause notices"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/cryptography-openssl@0.50.2",
+      "name": "cryptography-openssl",
+      "version": "0.50.2",
+      "supplier": {
+        "name": "The Python Cryptographic Authority"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/cryptography-openssl@0.50.2",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:coverage",
+          "value": "covered by cryptography Apache-2.0 OR BSD-3-Clause notices"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/cryptography-x509@0.50.2",
+      "name": "cryptography-x509",
+      "version": "0.50.2",
+      "supplier": {
+        "name": "The Python Cryptographic Authority"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/cryptography-x509@0.50.2",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:coverage",
+          "value": "covered by cryptography Apache-2.0 OR BSD-3-Clause notices"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/cryptography-x509-verification@0.50.2",
+      "name": "cryptography-x509-verification",
+      "version": "0.50.2",
+      "supplier": {
+        "name": "The Python Cryptographic Authority"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/cryptography-x509-verification@0.50.2",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:coverage",
+          "value": "covered by cryptography Apache-2.0 OR BSD-3-Clause notices"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/asn1@0.24.1",
+      "name": "asn1",
+      "version": "0.24.1",
+      "supplier": {
+        "name": "Alex Gaynor and individual contributors"
+      },
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/asn1@0.24.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c9795210620c0cb3f9a7ce4f882808c38e1ef7b347c90591dceae0886e031fb1"
+        }
+      ],
+      "copyright": "Copyright (c) Alex Gaynor and individual contributors.",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "BSD-3-Clause"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "BSD-3-Clause"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/asn1_derive@0.24.1",
+      "name": "asn1_derive",
+      "version": "0.24.1",
+      "supplier": {
+        "name": "Alex Gaynor and individual contributors"
+      },
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/asn1_derive@0.24.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "909e307f1cc32bb8bccbd98f446e6d1bf03fa30f7b53a4337da7181ad30fa11a"
+        }
+      ],
+      "copyright": "Copyright (c) Alex Gaynor and individual contributors.",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "BSD-3-Clause"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "BSD-3-Clause"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/base64@0.23.0",
+      "name": "base64",
+      "version": "0.23.0",
+      "supplier": {
+        "name": "Alice Maz and Marshall Pierce"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/base64@0.23.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b25655df2c3cdd83c5e5b293b88acd880332b2ddadd7c30ac43144fdc0033da9"
+        }
+      ],
+      "copyright": "Copyright (c) 2025 Alice Maz, Marshall Pierce",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/bitflags@2.13.1",
+      "name": "bitflags",
+      "version": "2.13.1",
+      "supplier": {
+        "name": "The Rust Project Developers"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/bitflags@2.13.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b588b76d00fde79687d7646a9b5bdf3cc0f655e0bbd080335a95d7e96f3587da"
+        }
+      ],
+      "copyright": "Copyright (c) 2014 The Rust Project Developers",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/cfg-if@1.0.4",
+      "name": "cfg-if",
+      "version": "1.0.4",
+      "supplier": {
+        "name": "Alex Crichton"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/cfg-if@1.0.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
+        }
+      ],
+      "copyright": "Copyright (c) 2014 Alex Crichton",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/foreign-types@0.3.2",
+      "name": "foreign-types",
+      "version": "0.3.2",
+      "supplier": {
+        "name": "The foreign-types Developers"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/foreign-types@0.3.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f6f339eb8adc052cd2ca78910fda869aefa38d22d5cb648e6485e4d3fc06f3b1"
+        }
+      ],
+      "copyright": "Copyright (c) 2017 The foreign-types Developers",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/foreign-types-shared@0.1.1",
+      "name": "foreign-types-shared",
+      "version": "0.1.1",
+      "supplier": {
+        "name": "The foreign-types Developers"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/foreign-types-shared@0.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "00b0228411908ca8685dba7fc2cdd70ec9990a6e753e89b6ac91a84c40fbaf4b"
+        }
+      ],
+      "copyright": "Copyright (c) 2017 The foreign-types Developers",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/heck@0.5.0",
+      "name": "heck",
+      "version": "0.5.0",
+      "supplier": {
+        "name": "The Rust Project Developers"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/heck@0.5.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
+        }
+      ],
+      "copyright": "Copyright (c) 2015 The Rust Project Developers",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/itoa@1.0.18",
+      "name": "itoa",
+      "version": "1.0.18",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/itoa@1.0.18",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
+        }
+      ],
+      "copyright": "Copyright (c) David Tolnay",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/libc@0.2.189",
+      "name": "libc",
+      "version": "0.2.189",
+      "supplier": {
+        "name": "The Rust Project Developers"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/libc@0.2.189",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2"
+        }
+      ],
+      "copyright": "Copyright (c) The Rust Project Developers",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/once_cell@1.21.4",
+      "name": "once_cell",
+      "version": "1.21.4",
+      "supplier": {
+        "name": "Aleksey Kladov"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/once_cell@1.21.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
+        }
+      ],
+      "copyright": "Copyright (c) Aleksey Kladov",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/openssl@0.10.81",
+      "name": "openssl",
+      "version": "0.10.81",
+      "supplier": {
+        "name": "Steven Fackler"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/openssl@0.10.81",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "77823a27f0babb03091cb9ed9ef80af3b39dbc82f97e8fa530374b7dafd87a45"
+        }
+      ],
+      "copyright": "Copyright 2011-2017 Google Inc.; 2013 Jack Lloyd; 2013-2014 Steven Fackler",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/openssl-macros@0.1.1",
+      "name": "openssl-macros",
+      "version": "0.1.1",
+      "supplier": {
+        "name": "Steven Fackler"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/openssl-macros@0.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a948666b637a0f465e8564c73e89d4dde00d72d4d473cc972f390fc3dcee7d9c"
+        }
+      ],
+      "copyright": "Copyright (c) 2022 Steven Fackler",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/openssl-sys@0.9.117",
+      "name": "openssl-sys",
+      "version": "0.9.117",
+      "supplier": {
+        "name": "Alex Crichton and Steven Fackler"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/openssl-sys@0.9.117",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b47e7e6bb2c38cd930d25a23b40fa52e068c10e85f3e03a7f5ba5aaca5713695"
+        }
+      ],
+      "copyright": "Copyright (c) 2014 Alex Crichton",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/pem@4.0.0",
+      "name": "pem",
+      "version": "4.0.0",
+      "supplier": {
+        "name": "Jonathan Creekmore"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/pem@4.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d354a98a3d1251555de99e8fdd8afda05573c31b82f59063a7b0a29b5527f120"
+        }
+      ],
+      "copyright": "Copyright (c) 2016 Jonathan Creekmore",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/portable-atomic@1.14.0",
+      "name": "portable-atomic",
+      "version": "1.14.0",
+      "supplier": {
+        "name": "portable-atomic developers"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/portable-atomic@1.14.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3d20d5497ef88037a52ff98267d066e7f11fcc5e99bbfbd58a42336193aacec3"
+        }
+      ],
+      "copyright": "Copyright (c) the portable-atomic developers",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "Apache-2.0 OR MIT"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/proc-macro2@1.0.107",
+      "name": "proc-macro2",
+      "version": "1.0.107",
+      "supplier": {
+        "name": "David Tolnay and Alex Crichton"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/proc-macro2@1.0.107",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9"
+        }
+      ],
+      "copyright": "Copyright (c) David Tolnay and Alex Crichton",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/pyo3@0.29.2",
+      "name": "pyo3",
+      "version": "0.29.2",
+      "supplier": {
+        "name": "PyO3 Project and Contributors"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/pyo3@0.29.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4688ddedf473e32662b9b067670129a8afb8c18e351482c70d62ba4a88171e8b"
+        }
+      ],
+      "copyright": "Copyright (c) 2023-present PyO3 Project and Contributors",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/pyo3-ffi@0.29.2",
+      "name": "pyo3-ffi",
+      "version": "0.29.2",
+      "supplier": {
+        "name": "PyO3 Project and Contributors"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/pyo3-ffi@0.29.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e591a95526fead067432c3b3a33fc74770b87b1e04e73671090d9c2055a2b327"
+        }
+      ],
+      "copyright": "Copyright (c) 2023-present PyO3 Project and Contributors",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/pyo3-macros@0.29.2",
+      "name": "pyo3-macros",
+      "version": "0.29.2",
+      "supplier": {
+        "name": "PyO3 Project and Contributors"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/pyo3-macros@0.29.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73225868fc1cd84eef2c3c230ddb91273bf1de46aeb8a4248da76d32a0924a1c"
+        }
+      ],
+      "copyright": "Copyright (c) 2023-present PyO3 Project and Contributors",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/pyo3-macros-backend@0.29.2",
+      "name": "pyo3-macros-backend",
+      "version": "0.29.2",
+      "supplier": {
+        "name": "PyO3 Project and Contributors"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/pyo3-macros-backend@0.29.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "571575aa3749fa6216757dd47d2a3e7ef360f329a40f0666a9fbd14889024952"
+        }
+      ],
+      "copyright": "Copyright (c) 2023-present PyO3 Project and Contributors",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/quote@1.0.47",
+      "name": "quote",
+      "version": "1.0.47",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/quote@1.0.47",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001"
+        }
+      ],
+      "copyright": "Copyright (c) David Tolnay",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/self_cell@1.3.0",
+      "name": "self_cell",
+      "version": "1.3.0",
+      "supplier": {
+        "name": "Lukas Bergdoll"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/self_cell@1.3.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2ab42ca02749e120097e328d91d415325bdf43b1c72c4c8badf37375fe40a813"
+        }
+      ],
+      "copyright": "Copyright (c) Lukas Bergdoll",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "Apache-2.0 OR GPL-2.0-only"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/syn@2.0.119",
+      "name": "syn",
+      "version": "2.0.119",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/syn@2.0.119",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297"
+        }
+      ],
+      "copyright": "Copyright (c) David Tolnay",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "MIT OR Apache-2.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/unicode-ident@1.0.24",
+      "name": "unicode-ident",
+      "version": "1.0.24",
+      "supplier": {
+        "name": "David Tolnay and Unicode, Inc."
+      },
+      "licenses": [
+        {
+          "expression": "MIT AND Unicode-3.0"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:cargo/unicode-ident@1.0.24",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
+        }
+      ],
+      "copyright": "Copyright (c) David Tolnay; Unicode data Copyright \u00a9 1991-2023 Unicode, Inc.",
+      "properties": [
+        {
+          "name": "parseyourrfp:declared-license",
+          "value": "(MIT OR Apache-2.0) AND Unicode-3.0"
+        },
+        {
+          "name": "parseyourrfp:license-election",
+          "value": "MIT AND Unicode-3.0"
+        },
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/cc@1.4.0",
+      "name": "cc",
+      "version": "1.4.0",
+      "supplier": {
+        "name": "cc"
+      },
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "scope": "excluded",
+      "purl": "pkg:cargo/cc@1.4.0",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:distribution",
+          "value": "build-only; not redistributed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/find-msvc-tools@0.1.9",
+      "name": "find-msvc-tools",
+      "version": "0.1.9",
+      "supplier": {
+        "name": "find-msvc-tools"
+      },
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "scope": "excluded",
+      "purl": "pkg:cargo/find-msvc-tools@0.1.9",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:distribution",
+          "value": "build-only; not redistributed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/pkg-config@0.3.33",
+      "name": "pkg-config",
+      "version": "0.3.33",
+      "supplier": {
+        "name": "pkg-config"
+      },
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "scope": "excluded",
+      "purl": "pkg:cargo/pkg-config@0.3.33",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:distribution",
+          "value": "build-only; not redistributed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/pyo3-build-config@0.29.2",
+      "name": "pyo3-build-config",
+      "version": "0.29.2",
+      "supplier": {
+        "name": "pyo3-build-config"
+      },
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "scope": "excluded",
+      "purl": "pkg:cargo/pyo3-build-config@0.29.2",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:distribution",
+          "value": "build-only; not redistributed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/shlex@2.0.1",
+      "name": "shlex",
+      "version": "2.0.1",
+      "supplier": {
+        "name": "shlex"
+      },
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "scope": "excluded",
+      "purl": "pkg:cargo/shlex@2.0.1",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:distribution",
+          "value": "build-only; not redistributed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/target-lexicon@0.13.5",
+      "name": "target-lexicon",
+      "version": "0.13.5",
+      "supplier": {
+        "name": "target-lexicon"
+      },
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH LLVM-exception"
+        }
+      ],
+      "scope": "excluded",
+      "purl": "pkg:cargo/target-lexicon@0.13.5",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:distribution",
+          "value": "build-only; not redistributed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/vcpkg@0.2.15",
+      "name": "vcpkg",
+      "version": "0.2.15",
+      "supplier": {
+        "name": "vcpkg"
+      },
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "scope": "excluded",
+      "purl": "pkg:cargo/vcpkg@0.2.15",
+      "properties": [
+        {
+          "name": "parseyourrfp:bundled-with",
+          "value": "cryptography@50.0.2"
+        },
+        {
+          "name": "parseyourrfp:distribution",
+          "value": "build-only; not redistributed"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:generic/ParseYourRFP@1.0.0",
+      "dependsOn": [
+        "pkg:pypi/pyside6-essentials@6.12.0",
+        "pkg:pypi/shiboken6@6.12.0",
+        "pkg:generic/qt@6.12.0",
+        "pkg:pypi/cryptography@50.0.2",
+        "pkg:pypi/openpyxl@3.1.5",
+        "pkg:pypi/python-docx@1.2.0",
+        "pkg:pypi/lxml@6.1.3",
+        "pkg:pypi/pdfplumber@0.11.10",
+        "pkg:pypi/pypdfium2@5.15.2",
+        "pkg:pypi/pillow@13.0.0",
+        "pkg:generic/cpython@3.12.10",
+        "pkg:generic/openssl@3.6.3",
+        "pkg:generic/feather-icons",
+        "pkg:generic/vcredist@14"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pyside6-essentials@6.12.0",
+      "dependsOn": [
+        "pkg:pypi/shiboken6@6.12.0",
+        "pkg:generic/qt@6.12.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/shiboken6@6.12.0",
+      "dependsOn": [
+        "pkg:generic/qt@6.12.0"
+      ]
+    },
+    {
+      "ref": "pkg:generic/qt@6.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cryptography@50.0.2",
+      "dependsOn": [
+        "pkg:pypi/cffi@2.1.1",
+        "pkg:generic/openssl@4.0.3",
+        "pkg:cargo/cryptography-cffi@0.50.2",
+        "pkg:cargo/cryptography-crypto@0.50.2",
+        "pkg:cargo/cryptography-keepalive@0.50.2",
+        "pkg:cargo/cryptography-key-parsing@0.50.2",
+        "pkg:cargo/cryptography-openssl@0.50.2",
+        "pkg:cargo/cryptography-x509@0.50.2",
+        "pkg:cargo/cryptography-x509-verification@0.50.2",
+        "pkg:cargo/asn1@0.24.1",
+        "pkg:cargo/asn1_derive@0.24.1",
+        "pkg:cargo/base64@0.23.0",
+        "pkg:cargo/bitflags@2.13.1",
+        "pkg:cargo/cfg-if@1.0.4",
+        "pkg:cargo/foreign-types@0.3.2",
+        "pkg:cargo/foreign-types-shared@0.1.1",
+        "pkg:cargo/heck@0.5.0",
+        "pkg:cargo/itoa@1.0.18",
+        "pkg:cargo/libc@0.2.189",
+        "pkg:cargo/once_cell@1.21.4",
+        "pkg:cargo/openssl@0.10.81",
+        "pkg:cargo/openssl-macros@0.1.1",
+        "pkg:cargo/openssl-sys@0.9.117",
+        "pkg:cargo/pem@4.0.0",
+        "pkg:cargo/portable-atomic@1.14.0",
+        "pkg:cargo/proc-macro2@1.0.107",
+        "pkg:cargo/pyo3@0.29.2",
+        "pkg:cargo/pyo3-ffi@0.29.2",
+        "pkg:cargo/pyo3-macros@0.29.2",
+        "pkg:cargo/pyo3-macros-backend@0.29.2",
+        "pkg:cargo/quote@1.0.47",
+        "pkg:cargo/self_cell@1.3.0",
+        "pkg:cargo/syn@2.0.119",
+        "pkg:cargo/unicode-ident@1.0.24"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/cffi@2.1.1",
+      "dependsOn": [
+        "pkg:pypi/pycparser@3.12"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pycparser@3.12",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/openpyxl@3.1.5",
+      "dependsOn": [
+        "pkg:pypi/et-xmlfile@2.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/et-xmlfile@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-docx@1.2.0",
+      "dependsOn": [
+        "pkg:pypi/lxml@6.1.3",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/lxml@6.1.3",
+      "dependsOn": [
+        "pkg:generic/libxml2@2.11.9",
+        "pkg:generic/libxslt@1.1.45",
+        "pkg:generic/zlib@1.3.2",
+        "pkg:generic/libiconv@1.17.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pdfplumber@0.11.10",
+      "dependsOn": [
+        "pkg:pypi/pdfminer.six@20260107",
+        "pkg:pypi/pypdfium2@5.15.2",
+        "pkg:pypi/pillow@13.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pdfminer.six@20260107",
+      "dependsOn": [
+        "pkg:pypi/charset-normalizer@3.5.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pypdfium2@5.15.2",
+      "dependsOn": [
+        "pkg:generic/pdfium@159.0.8149.0"
+      ]
+    },
+    {
+      "ref": "pkg:generic/pdfium@159.0.8149.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pillow@13.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/charset-normalizer@3.5.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:generic/cpython@3.12.10",
+      "dependsOn": [
+        "pkg:generic/openssl@3.0.16"
+      ]
+    },
+    {
+      "ref": "pkg:generic/openssl@3.0.16",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:generic/openssl@3.6.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:generic/openssl@4.0.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:generic/libiconv@1.17.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:generic/libxml2@2.11.9",
+      "dependsOn": [
+        "pkg:generic/zlib@1.3.2",
+        "pkg:generic/libiconv@1.17.1"
+      ]
+    },
+    {
+      "ref": "pkg:generic/libxslt@1.1.45",
+      "dependsOn": [
+        "pkg:generic/libxml2@2.11.9"
+      ]
+    },
+    {
+      "ref": "pkg:generic/zlib@1.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:generic/feather-icons",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:generic/vcredist@14",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/cryptography-cffi@0.50.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/cryptography-crypto@0.50.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/cryptography-keepalive@0.50.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/cryptography-key-parsing@0.50.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/cryptography-openssl@0.50.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/cryptography-x509@0.50.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/cryptography-x509-verification@0.50.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/asn1@0.24.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/asn1_derive@0.24.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/base64@0.23.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/bitflags@2.13.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/cfg-if@1.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/foreign-types@0.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/foreign-types-shared@0.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/heck@0.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/itoa@1.0.18",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/libc@0.2.189",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/once_cell@1.21.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/openssl@0.10.81",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/openssl-macros@0.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/openssl-sys@0.9.117",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/pem@4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/portable-atomic@1.14.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/proc-macro2@1.0.107",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/pyo3@0.29.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/pyo3-ffi@0.29.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/pyo3-macros@0.29.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/pyo3-macros-backend@0.29.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/quote@1.0.47",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/self_cell@1.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/syn@2.0.119",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/unicode-ident@1.0.24",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/cc@1.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/find-msvc-tools@0.1.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/pkg-config@0.3.33",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/pyo3-build-config@0.29.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/shlex@2.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/target-lexicon@0.13.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/vcpkg@0.2.15",
+      "dependsOn": []
+    }
+  ]
+}

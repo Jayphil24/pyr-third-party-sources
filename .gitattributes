@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Release archives are binary assets and are not stored in Git.
+*.tar.gz binary
+*.tar.xz binary
+*.tgz binary
+*.zip binary
+*.7z binary

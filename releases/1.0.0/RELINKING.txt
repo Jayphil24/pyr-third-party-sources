@@ -1,0 +1,17 @@
+ParseYourRFP 1.0.0 library replacement and relinking
+
+ParseYourRFP uses dynamically linked Qt, PySide6, and Shiboken libraries.
+Those files are installed under _internal\PySide6 and _internal\shiboken6.
+A compatible replacement library can be copied over the installed file.
+
+lxml is loaded as separate Python extension modules under _internal\lxml.
+GNU libiconv 1.17, packaged for Windows as revision 1.17.1, is statically
+linked into those lxml modules.
+A rebuilt lxml extension that uses a modified libiconv can replace the
+installed lxml .pyd files. SOURCE-OFFER.txt covers the corresponding
+libiconv source, the Windows patches and build scripts, the lxml 6.1.3
+source, the pinned native libraries needed to relink lxml, and
+REBUILD-LXML-LIBICONV.txt and rebuild_lxml_standalone.py.
+
+Replacement or debugging of these third-party libraries does not require
+the proprietary ParseYourRFP source code.

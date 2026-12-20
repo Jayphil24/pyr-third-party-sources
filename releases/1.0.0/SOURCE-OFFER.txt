@@ -1,0 +1,42 @@
+ParseYourRFP 1.0.0 corresponding source offer
+
+This distribution includes third-party libraries licensed under the
+GNU Lesser General Public License. ParseYourRFP, LLC will provide the
+exact corresponding source code and the build or relinking materials
+needed to replace those libraries.
+
+Covered libraries in this release:
+- Qt 6.12.0 libraries used by ParseYourRFP, including Qt Core, Gui,
+  Widgets, Network, Svg, and OpenGL
+- PySide6-Essentials 6.12.0
+- Shiboken6 6.12.0
+- GNU libiconv 1.17, packaged for Windows as revision 1.17.1 and
+  statically linked into the lxml 6.1.3 Windows extension modules
+
+The corresponding source and relinking materials for this release are:
+- Qt 6.12.0, PySide6-Essentials 6.12.0, and Shiboken6 6.12.0 sources
+- GNU libiconv 1.17 upstream source
+- winlibs/libiconv commit 880a1fa8b5581e37e136a7b051947d3ea39097b6,
+  including the Windows sources, generated configuration files, and
+  MSVC project files used to build libiconv 1.17.1
+- libxml2-win-binaries 2026.05.17 patches, build scripts, and CI workflow
+- lxml 6.1.3 source
+- the exact Windows static libraries libxml2 2.11.9, libxslt 1.1.45,
+  zlib 1.3.2, and iconv 1.17.1, plus the matching winlibs sources
+- the pinned rebuild procedure REBUILD-LXML-LIBICONV.txt
+- the standalone rebuild helper rebuild_lxml_standalone.py
+
+This offer is valid for three years from the date you received this
+distribution. The source will be provided on a medium customarily used
+for software interchange, for a charge no more than the cost of
+physically performing the source distribution.
+
+Requests may be sent to:
+ParseYourRFP, LLC
+Customer Support: support@parseyourrfp.com
+Licensing: licenses@parseyourrfp.com
+Website: https://parseyourrfp.com
+
+The installed Qt, PySide6, Shiboken, and lxml libraries are separate
+files. RELINKING.txt describes how those files can be replaced.
+SOURCE-OFFER

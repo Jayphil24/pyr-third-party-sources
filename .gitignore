@@ -1,0 +1,13 @@
+# Large corresponding-source archives are GitHub release assets.
+# They must not be committed as ordinary Git files.
+*.tar.gz
+*.tar.xz
+*.tgz
+*.zip
+*.7z
+
+# Local staging and editor files
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/
