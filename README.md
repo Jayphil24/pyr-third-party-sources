@@ -65,5 +65,3 @@ For ParseYourRFP 1.0.0, see [releases/1.0.0/README.md](releases/1.0.0/README.md)
 
 ## Publication
 
-GitHub tags and releases are created only after Product Manager approval.
-This repository does not publish releases automatically.
